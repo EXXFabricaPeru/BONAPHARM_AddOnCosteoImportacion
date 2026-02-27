@@ -35,6 +35,9 @@
     <StartupObject>EXX_BPH_CosteoImportacion.Presentation.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="EXX_Metadata.BL">
+      <HintPath>bin\Debug\EXX_Metadata.BL.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="System.Xml.Linq" />
@@ -65,6 +68,32 @@
     <None Include="Forms\USRForms\FormCostosAduaneros.b1f">
       <FormCategory>UserForm</FormCategory>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Resources\Scripts\HANA\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\BO\UF.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\BO\UO.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\BO\UT.xml">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Gif\gif.gif">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Gif\gif.html">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Gif\Wait.srf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Scripts\SQL\TextFile1.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 

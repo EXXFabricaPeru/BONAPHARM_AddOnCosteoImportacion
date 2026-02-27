@@ -32,7 +32,7 @@ namespace EXX_BPH_CosteoImportacion.Presentation.Forms.SBOForms
             BubbleEvent = true;
             //Validar que no haya stock en almacén de importacion
 
-            BubbleEvent = !ExisteItemEnAlmacenImportacion();
+            //BubbleEvent = !ExisteItemEnAlmacenImportacion();
         }
 
         private void GenerateUserControls()

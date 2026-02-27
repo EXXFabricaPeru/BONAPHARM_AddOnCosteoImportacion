@@ -112,6 +112,7 @@ namespace EXX_BPH_CosteoImportacion.Presentation.Forms.USRForms
             dbsEXD_OCIP.SetValue("U_FECHA_DOCUMENTO", 0, stockTransfer.DocDate.ToString("yyyyMMdd"));
             dbsEXD_OCIP.SetValue("U_COD_ALMACEN_ORG", 0, stockTransfer.FromWarehouse);
             dbsEXD_OCIP.SetValue("U_COD_ALMACEN_DST", 0, stockTransfer.ToWarehouse);
+            dbsEXD_OCIP.SetValue("U_NUM_IMPORTACION", 0, ObtenerNumeroDeImportacion());
 
             dbsEXD_CIP1.Clear();
             recSet.DoQuery("select * from OALC");
@@ -300,6 +301,16 @@ namespace EXX_BPH_CosteoImportacion.Presentation.Forms.USRForms
         private void Button0_PressedAfter(object sboObject, SAPbouiCOM.SBOItemEventArg pVal)
         {
             MostrarDatosPorEstado();
+        }
+
+        private string ObtenerNumeroDeImportacion()
+        {
+            var recSet = (SAPbobsCOM.Recordset)SBOCompany.GetBusinessObject(SAPbobsCOM.BoObjectTypes.BoRecordset);
+            var sqlQry = "select 'IM' + right('000000'+ ltrim(coalesce(max(DocEntry),0)+ 1),6) as \"NROIMP\" from \"@EXD_OCIP\"";
+
+            recSet.DoQuery(sqlQry);
+
+            return recSet.Fields.Item(0).Value.ToString();
         }
     }
 }

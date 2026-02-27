@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<BOM>
+  <BO>
+    <AdmInfo>
+      <Object>206</Object>
+    </AdmInfo>
+    <OUDO>
+      <row>
+        <Code>EXD_OCIP</Code>
+        <Name>EXD_OCIP</Name>
+        <TableName>EXD_OCIP</TableName>
+        <TYPE>3</TYPE>
+        <MngSeries>N</MngSeries>
+        <CanFind>N</CanFind>
+        <CanYrTrnsf>N</CanYrTrnsf>
+        <CanDefForm>N</CanDefForm>
+        <CanLog>N</CanLog>
+        <CanDelete>N</CanDelete>
+        <CanCancel>Y</CanCancel>
+        <CanClose>Y</CanClose>
+      </row>
+    </OUDO>
+    <UDO1>
+      <row>
+        <TableName>EXD_CIP1</TableName>
+      </row>
+    </UDO1>
+  </BO>
+</BOM>
